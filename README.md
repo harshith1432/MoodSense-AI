@@ -1,5 +1,7 @@
 # MoodSense AI 🧠✨
 
+[![CI](https://github.com/harshith1432/MoodSense-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/MoodSense-AI/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 **MoodSense AI** is an advanced emotional intelligence platform that analyzes user sentiment through multiple modalities: **Text**, **Voice**, and **Facial Expressions**. It provides real-time feedback, actionable advice, and suggested responses to help users navigate social interactions and manage their emotional well-being.
 
 ## 🚀 Features
